@@ -1,0 +1,23 @@
+The Horizon Technology Research Center was established in 2018.
+
+The research center is located in Bowie, Maryland.
+
+Dr. Sarah Mitchell is the director of the research center.
+
+The research center employs 45 researchers.
+
+The annual research budget is $2.5 million.
+
+The center specializes in artificial intelligence, cybersecurity, and cloud computing.
+
+The research center uses Apache Spark for large-scale data processing.
+
+The center partnered with Amazon Web Services in 2022.
+
+The research center offers 20 student internships every year.
+
+The research center opens at 8:00 AM and closes at 6:00 PM.
+
+The center launched its phishing detection project in 2024.
+
+The phishing detection model achieved an accuracy of 96 percent.
